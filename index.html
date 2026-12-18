@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="Независимый демонстрационный концепт главной OnlineTur.ru">
+<meta name="theme-color" content="#dce5ed"><title>ОнлайнТур · Персональный подбор</title>
+<link rel="stylesheet" href="style.css"><link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin><script defer src="app.js"></script>
+</head><body>
+<a class="skip" href="#main">К основному содержанию</a>
+<header class="top"><a class="brand" href="#main" aria-label="Onlinetur.ru — к началу">Onlinetur.ru</a><a class="self" href="https://www.onlinetur.ru/poisk.php" target="_blank" rel="noopener noreferrer">Найти тур самостоятельно <span aria-hidden="true">↗</span></a></header>
+<main id="main">
+<section class="hero" aria-labelledby="headline">
+<figure class="hero-art"><img src="assets/villa.webp" srcset="assets/villa-small.webp 900w, assets/villa.webp 1536w" sizes="(max-width:720px) 100vw, 78vw" width="1536" height="1024" alt="Вилла над глубоким синим морем с личным бассейном" fetchpriority="high"><figcaption>Иллюстрация</figcaption></figure>
+<div class="hero-copy"><h1 id="headline">Отдых,<br>собранный<br><span>для вас</span></h1><p>Персональный подбор с&nbsp;тревел-экспертом</p></div>
+<div class="dossier">
+<p class="eyebrow">Пример запроса</p><h2>Мальдивы вдвоём</h2>
+<dl><div><dt>Даты</dt><dd id="hero-dates">Не выбраны</dd></div><div><dt>Бюджет</dt><dd id="hero-budget">Не указан</dd></div><div><dt>Пожелания</dt><dd id="hero-wish">Вилла с личным бассейном</dd></div></dl>
+<button class="primary" type="button" data-open>Обсудить с экспертом</button>
+</div></section>
+<section class="how" aria-labelledby="how-title"><h2 id="how-title">Что берёт на себя эксперт</h2>
+<div class="steps"><article><span aria-hidden="true">01</span><h3>Сравнит варианты</h3><p>Подберёт отели под ваш запрос: от типа виллы до уединённости пляжа.</p></article><article><span aria-hidden="true">02</span><h3>Проверит детали</h3><p>Уточнит цены и наличие, сравнит рейсы и варианты трансфера.</p></article><article><span aria-hidden="true">03</span><h3>Останется на связи</h3><p>Поможет с вопросами до вылета и во время отдыха.</p></article></div>
+</section>
+<section class="choices" aria-label="Два способа подобрать поездку"><div><p class="eyebrow">Персональный подбор</p><h2>Начните с того, что для вас важно</h2><button class="primary" type="button" data-open>Составить черновик поездки <span aria-hidden="true">↗</span></button></div><div><p class="eyebrow">Самостоятельный поиск</p><h3>Знаете направление?</h3><p>Актуальные туры, отели и цены в действующем поиске ОнлайнТур.</p><a href="https://www.onlinetur.ru/poisk.php" target="_blank" rel="noopener noreferrer">Открыть поиск <span aria-hidden="true">↗</span></a></div></section>
+</main>
+<footer><span>Onlinetur.ru · Независимый дизайн-концепт</span><a href="https://www.onlinetur.ru/" target="_blank" rel="noopener noreferrer">Официальный сайт ↗</a></footer>
+<dialog id="brief" aria-labelledby="brief-title"><div class="modal">
+<button class="close" type="button" aria-label="Закрыть" data-close>×</button>
+<p class="eyebrow">Демо · данные не отправляются</p><h2 id="brief-title">Мальдивы вдвоём</h2>
+<form id="preferences" novalidate>
+<p class="hint">Укажите удобные даты и то, что важно в поездке. Все поля необязательные.</p>
+<div class="date-grid"><label>Вылет<input type="date" id="start"></label><label>Возвращение<input type="date" id="end"></label></div>
+<p class="error" id="date-error" role="alert" hidden>Дата возвращения должна быть не раньше даты вылета.</p>
+<label>Бюджет на двоих, ₽<input type="text" inputmode="numeric" id="budget" maxlength="12" placeholder="Например, 450 000"></label>
+<label>Пожелания<textarea id="wish" rows="2" maxlength="180">Вилла с личным бассейном</textarea></label>
+<button class="primary" type="submit">Собрать черновик</button>
+</form>
+<div id="summary" hidden><p>Черновик готов. Он не отправлен.</p><dl id="summary-lines"></dl><button type="button" id="edit" class="secondary">Изменить параметры</button><a class="official" href="https://www.onlinetur.ru/maldivi.htm" target="_blank" rel="noopener noreferrer">На официальный сайт ↗</a></div>
+</div></dialog>
+</body></html>
